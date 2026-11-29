@@ -1,0 +1,253 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+            html, body {
+                margin: 0;
+                padding: 0;
+            }
+            /* Sticky footer column: page is at least one screen tall,
+               the hero grows to fill any leftover space, footer stays at the bottom. */
+            .maincontent {
+                max-width: 1440px;
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                padding: 0px;
+                margin: 0 auto;
+            }
+.header {
+    background-color: #913b58;
+    padding: 14px 20px;
+    text-align: center;
+    font-size: 18px;
+    flex-shrink: 0;
+    width: 100%;
+}
+.header p {
+    color: white;
+    font-size: 18px;
+    margin: 0;
+    align-items: center;
+}
+.header-2 {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 20px 60px;
+    background-color: white;
+}
+.search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.search input{
+    border: #3B1022;
+    background-color: white;
+    font-size: 14px;
+    width: 100%;
+    max-width: 180px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border-style: solid;
+}
+
+.right {
+    display: flex;
+    justify-content: flex-end;
+    gap: 24px;
+}
+.fa-regular, .fa-solid {
+    width: 28px;
+    height: 28px;
+    /* color: black; */
+    cursor: pointer;
+}
+.right i {
+    font-size: 30px;
+    color: #3B1022;
+    /* gap: 20px; */
+    /* transition: all 0.3s ease; */
+}
+.search i {
+    font-size: 30px;
+    color: #3B1022;
+}
+.footer {
+    background-color: #913b58;
+    color: white;
+    padding: 18px 20px;
+    text-align: center;
+    font-size: 18px;
+    flex-shrink: 0;
+    width: 100%;
+}
+.footer h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+.hero-section {
+    flex: 1 1 auto;
+    min-height: 320px;
+    overflow: hidden;
+}
+.hero-section img {
+    /* display: block; */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* object-position: center; */
+}
+.hero-text {
+    position: absolute;
+    top: 80%;
+    left: 10%;
+    text-align: center;
+width: 80%;
+    color: white;
+}
+.hero-text h1 {
+    font-size: 50px;
+    margin: 0;
+}
+.hero-text p {
+    font-size: 25px;
+    margin: 10px 0 0 0;
+}
+.hero-text button {
+    font-size: 20px;
+    margin: 20px 0 0 0;
+    color: white;
+    /* text-decoration: underline; */
+    background-color: #913b58;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    border: 5px solid #913b58;
+    align-items: center;
+    /* border: none; */
+}
+.logo { 
+    text-align: center;
+    padding: 10px 24px;
+    background-color: white;
+}
+.logo h1{ 
+    font-size: 40px;
+    /* font-family: cursive; */
+    font-weight: 1000;
+    color: #3B1022;
+
+}
+.logo p {
+    font-size: 30px;
+    color: #3B1022;
+    /* font-family: cursive; */
+}
+.navigation-bar {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    background-color: #913b58;
+    padding: 18px;
+}
+.navigation-bar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.navigation-bar a:hover {
+    /* text-decoration: underline; */
+    color: pink;
+}
+.navigation-bar a:active {
+    color: pink;
+}
+.footer a {
+    color: white;
+    text-decoration: none;
+    gap: 100px;
+}
+.footer a:hover {
+    color: pink;
+}
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    /* align-items: center; */
+}
+        </style>
+    </head>
+    <body>
+        <div class="maincontent">
+        <div class="header">
+<p>Style in your own form, Free shipping on orders $100.</p>
+        </div>
+        <div class="header-2">
+        <div class="search">
+            <input type="text" placeholder="Search products...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <!-- <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="11" cy="11" r="7"></circle>
+  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+</svg> -->
+            </div>
+            <div class="logo">
+                <h1 class="logo-name">TEMS</h1>
+                <p class="tagline">Build your perfect look....</p>
+            </div>
+            <div class="right">
+                <i class="fa-regular fa-heart"></i>
+                <!-- <svg class="icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+</svg> -->
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <!-- <svg class="icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="9" cy="21" r="1"></circle>
+  <circle cx="20" cy="21" r="1"></circle>
+  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+</svg> -->
+            </div>
+        </div>
+        <div class="navigation-bar">
+  <a href="#clothing">Clothing</a>
+  <a href="#Bags">Bags</a>
+  <a href="#Jewelry">Jewelry & Accessories</a>
+  <a href="#Shoes">Shoes</a>
+  <a href="#saved outfits">Saved Outfits</a>
+        </div>
+            <div class="hero-section">
+                <img src="images/heropic copy.jpg" alt="Model wearing the TEMÉ collection">
+                <div class="hero-text">
+                    <h1>Dress like you mean it</h1> <br>
+                    <p>Discover pieces that make you feel like you....</p>
+                    <button type="button">Shop Now</button>
+                </div>
+            </div>
+            <div class="footer">
+                <h2>contact us</h2> <hr>
+                <div class="footer-icons">
+                <a href="mailto:temé@gmail.com"><i class="fa-regular fa-envelope"></i></a>
+                <a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.twitter.com" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            </div>
+            </div>
+        </div>
+    </body>
+</html>
